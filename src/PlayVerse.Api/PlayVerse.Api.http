@@ -1,0 +1,6 @@
+@PlayVerse.Api_HostAddress = http://localhost:5213
+
+GET {{PlayVerse.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
